@@ -4,7 +4,7 @@ import { coupleNames } from '../site'
 
 const links = [
   { to: '/', label: 'Home' },
-  { to: '/details', label: 'Details' },
+  { to: '/details', label: 'Reception Details' },
   { to: '/announcements', label: 'Announcements' },
 ]
 

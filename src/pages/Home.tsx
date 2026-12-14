@@ -57,7 +57,7 @@ export function Home() {
             to="/details"
             className="rounded-full bg-sage px-6 py-3 text-sm tracking-[0.14em] text-white uppercase transition hover:bg-sage-dark"
           >
-            Reception Details
+            Reception/Open Details
           </Link>
           <Link
             to="/announcements"
