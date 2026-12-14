@@ -3,7 +3,8 @@ title: Reception Details
 date: 2027-01-15
 ---
 
-Our wedding reception will be\
+Our wedding reception will be
+
 Friday, January 15, 2027\
 6-8 pm\
 1136 W 700 S Pleasant Grove, UT 84602.
