@@ -1,5 +1,5 @@
 ---
-title: Reception/Open Details
+title: Reception/Open House Details
 ---
 
 Our wedding reception will be
