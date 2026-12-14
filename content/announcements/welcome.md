@@ -1,6 +1,5 @@
 ---
-title: Reception Details
-date: 2027-01-15
+title: Reception/Open Details
 ---
 
 Our wedding reception will be
