@@ -4,18 +4,18 @@ date: 2027-01-15
 ---
 
 Our wedding reception will be\
-January 15, 2027\
+Friday, January 15, 2027\
 6-8 pm\
 1136 W 700 S Pleasant Grove, UT 84602.
 
 We will also be having open houses in Georgia and Arizona.
 
 Georgia\
-April 24, 2027\
+Saturday, April 24, 2027\
 6-8 pm
 
 Arizona\
-May 1, 2027\
+Saturday, May 1, 2027\
 6-8 pm
 
 Open house locations TBD, watch for updates here.\
