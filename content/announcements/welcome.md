@@ -10,10 +10,12 @@ January 15th, 6-8 pm\
 We will also be having open houses in Georgia and Arizona.
 
 Georgia\
-April 24th, 6-8 pm
+April 24th\
+6-8 pm
 
 Arizona\
-May 1st, 6-8 pm
+May 1st\
+6-8 pm
 
 Open house locations TBD, watch for updates here.\
 We hope to see you at whichever event you can come to!
