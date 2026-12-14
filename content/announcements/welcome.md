@@ -3,11 +3,20 @@ title: Reception Details
 date: 2027-01-15
 ---
 
-Our wedding reception will be on January 15, from 6-8 pm at 1136 W 700 S Pleasant Grove, UT 84602.
+Our wedding reception will be\
+January 15th, 6-8 pm\
+1136 W 700 S Pleasant Grove, UT 84602.
 
-We will also be having open houses in Georgia and Arizona in April. Details will be posted here as they are planned.
+We will also be having open houses in Georgia and Arizona.
 
-We hope to see you there!
+Georgia\
+April 24th, 6-8 pm
 
-With love, 
+Arizona\
+May 1st, 6-8 pm
+
+Open house locations TBD, watch for updates here.\
+We hope to see you at whichever event you can come to!
+
+With love,\
 Brenden & Rachel
