@@ -8,7 +8,7 @@ export function Announcements() {
   return (
     <article className="mx-auto max-w-2xl">
       <p className="text-center text-xs tracking-[0.32em] text-muted uppercase">
-        Updates
+
       </p>
       <h1 className="mt-3 text-center font-display text-5xl font-medium text-ink">
         Announcements
