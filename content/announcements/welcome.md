@@ -10,11 +10,11 @@ January 15th, 6-8 pm\
 We will also be having open houses in Georgia and Arizona.
 
 Georgia\
-April 24th\
+April 24, 2027\
 6-8 pm
 
 Arizona\
-May 1st\
+May 1, 2027\
 6-8 pm
 
 Open house locations TBD, watch for updates here.\
