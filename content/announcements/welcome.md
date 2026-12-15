@@ -13,7 +13,7 @@ We will also be having open houses in Georgia and Arizona.
 Georgia\
 Saturday, April 24, 2027\
 6-8 pm\
-Location: TBD, check back for updates!
+Location TBD, keep checking here for updates!
 
 Arizona\
 Saturday, May 1, 2027\
